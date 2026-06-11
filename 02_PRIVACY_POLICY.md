@@ -50,7 +50,7 @@ We do **not** profile users for advertising purposes. We do **not** sell, rent o
 
 ## 3. Children
 
-This game is rated **Everyone / PEGI 3**. We do not knowingly collect personal data from children under 13 (16 in some EU jurisdictions). The App relies solely on an anonymous device identifier, so no personally identifying child data is ever collected. If you believe a child has somehow been identified, contact us at **privacy@aibusinesstycoon.com** and we will purge the associated device_id within 7 days.
+This game is rated **Everyone / PEGI 3**. We do not knowingly collect personal data from children under 13 (16 in some EU jurisdictions). The App relies solely on an anonymous device identifier, so no personally identifying child data is ever collected. If you believe a child has somehow been identified, contact us at **contact.famedlvn@gmail.com** and we will purge the associated device_id within 7 days.
 
 ---
 
@@ -69,7 +69,7 @@ You have the right to:
 - Object to processing.
 - Lodge a complaint with your supervisory authority.
 
-Exercise any right by emailing **privacy@aibusinesstycoon.com** with your device_id. We respond within 30 days.
+Exercise any right by emailing **contact.famedlvn@gmail.com** with your device_id. We respond within 30 days.
 
 ---
 
@@ -113,9 +113,9 @@ We may update this Privacy Policy from time to time. Material changes will be an
 
 ## 10. Contact
 
-- 📧 Privacy questions: **privacy@aibusinesstycoon.com**
-- 🆘 In-app support: **support@aibusinesstycoon.com**
-- 📬 Postal address:
+- 📧 Privacy questions: **contact.famedlvn@gmail.com**
+- 🆘 In-app support: **contact.famedlvn@gmail.com**
+- 📬 Postal address: Portugal
 
   *AI Business Tycoon Studio*
 
